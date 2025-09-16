@@ -1,0 +1,14 @@
+{
+  "module_class": "GreenBypass",
+  "dnn": "internet",
+  "src_mac": "fa:16:3e:2b:31:f0",
+  "dst_mac": "fa:16:3e:69:f2:ee",
+  "src_ip": "10.146.106.239",
+  "dst_ip": "10.146.106.159",
+  "ip_ttl": 64,
+  "src_port": 6001,
+  "dst_port": 6002,
+  "sleep_ms": 5,
+  "enable_bypass": true,
+  "release_single_packet": true
+}
